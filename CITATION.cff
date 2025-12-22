@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+type: software
+title: "LatticeQuantumAffineGravityMonteCarlo"
+abstract: "Monte Carlo code for lattice quantum affine gravity ensembles."
+authors:
+  - family-names: "Silva"
+    given-names: "Agustín"
+    orcid: "https://orcid.org/0000-0003-0800-5060"
+repository-code: "https://github.com/silvaagu/LatticeQuantumAffineGravityMonteCarlo"
+url: "https://github.com/silvaagu/LatticeQuantumAffineGravityMonteCarlo"
+license: "MIT"
+version: "v0.1.0"
+date-released: "2025-12-01"
+keywords:
+  - "Monte Carlo"
+  - "Markov chain Monte Carlo"
+  - "lattice"
+  - "quantum gravity"
+  - "affine gravity"
