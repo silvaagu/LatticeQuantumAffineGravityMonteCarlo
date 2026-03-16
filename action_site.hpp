@@ -1,5 +1,5 @@
 #pragma once
-#include <vector>   // std::vector (only for the convenience wrapper)
+#include <vector>   // std::vector (only for convenient wrapper)
 #include <cmath>    // std::sqrt, std::abs
 #include <cassert>  // assert
 
